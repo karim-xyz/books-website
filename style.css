@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #222222;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #1DCD9F;
+    font-family: Monospace;
+    padding: 10px;
+}
+
+header, main, footer {
+    border: 2px solid #169976;
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #222222;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+header a {
+    color: #169976;
+    transition: color 0.15s ease;
+}
+
+header a:hover {
+    color: #1DCD9F;
+}
+
+header img, footer img {
+    height: 30px;
+    opacity: 65%;
+    transition: opacity 0.15s ease;
+}
+
+header img:hover, footer img:hover {
+    opacity: 100%;
+}
+
+.hero {
+    padding: 10%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+h1 {
+    font-size: clamp(1.6rem, 5vw, 3rem);
+}
+
+.hero p {
+    font-size: 1rem;
+    color: #169976;
+}
+
+h2 {
+    margin-bottom: 8px;
+    text-decoration: underline;
+}
+
+.books-list {
+    display: flex;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.books-list::-webkit-scrollbar {
+    display: none;
+}
+
+.book {
+    margin: 8px;
+    padding: 5px;
+    width: 170px;
+    border-radius: 3px;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+    text-align: center;
+}
+
+.book:hover {
+    transform: scale(1.03);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.book img {
+    height: 200px;
+    padding: 10px;
+}
+
+.book p {
+    color: white;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1rem;
+}
+
+@media screen and (max-width: 480px) {
+    .books-list {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    
+    .book {
+        width: 140px;
+    }
+    
+    .book img {
+        height: 170px;
+    }
+}
